@@ -1,0 +1,6 @@
+{
+  "name": "Boba Bloom",
+  "description": "Sip Something Beautiful. Modern Kenyan bubble tea and specialty coffee café in Nairobi with full drink customisation, M-Pesa checkout, and nationwide delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
